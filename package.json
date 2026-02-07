@@ -1,0 +1,21 @@
+{
+  "name": "first-node",
+  "version": "1.0.0",
+  "description": "first-node application",
+  "homepage": "https://github.com/orgpanki/first-node#readme",
+  "bugs": {
+    "url": "https://github.com/orgpanki/first-node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orgpanki/first-node.git"
+  },
+  "license": "ISC",
+  "author": "Pankaj Gupta",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  }
+}
